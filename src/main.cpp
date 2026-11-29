@@ -70,7 +70,7 @@ void loop()
     if (distanceCM < 100 && check == 0 && (currentMillis - lastMoveTime >= moveCooldown))
     {
       int randomBinary = random(0, 2);
-      int randomDirection = random(0, 91) + randomBinary * 90; // Random angle (0-180)
+      int randomDirection = random(30, 61) + randomBinary * 90; // Random angle (0-180)
 
       smoothMove(randomDirection); // Moves smoothly
 
